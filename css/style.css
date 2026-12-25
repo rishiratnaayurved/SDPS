@@ -21,9 +21,8 @@ img { display: block; max-width: 100%; }
 .site-header { height: 78px; background: rgba(255,255,255,.97); position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 18px rgba(27,39,78,.06); }
 .nav-wrap { height: 100%; display: flex; align-items: center; }
 .brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-.brand-mark { width: 44px; height: 44px; border: 3px solid var(--blue); border-radius: 10px 10px 15px 15px; display: grid; place-items: center; position: relative; transform: rotate(45deg); }
-.brand-mark::after { content: ""; position: absolute; inset: 5px; border: 1px solid #8ca1ff; border-radius: 6px; }
-.brand-mark span { transform: rotate(-45deg); color: var(--blue); font-weight: 800; font-size: 18px; z-index: 1; }
+.brand-logo { width: 48px; height: 48px; object-fit: contain; flex-shrink: 0; }
+.portal-preview .preview-disclaimer { margin: 10px 8px 2px; color: var(--muted); font-size: 10px; text-align: center; }
 .brand-copy { display: flex; flex-direction: column; }
 .brand-copy strong { color: var(--navy); font-size: 23px; line-height: 1; }
 .brand-copy small { color: var(--blue); font-size: 8px; font-weight: 800; letter-spacing: .2px; text-transform: uppercase; margin-top: 5px; }
@@ -37,7 +36,7 @@ img { display: block; max-width: 100%; }
 .nav-cta { min-height: 42px; margin-left: 25px; }
 .menu-toggle { display: none; }
 .hero { height: 520px; position: relative; overflow: hidden; background: #edf3fc; }
-.hero-image { position: absolute; inset: 0 0 0 42%; background: url("../assets/images/school-hero.png") center/cover no-repeat; }
+.hero-image { position: absolute; inset: 0 0 0 42%; background: url("../assets/images/logo/sdps-brand-banner.png") center/contain no-repeat; background-color: #0a1a4a; }
 .hero-image::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #edf3fc 0%, rgba(237,243,252,.92) 12%, rgba(237,243,252,.08) 50%); }
 .hero-inner { height: 100%; display: flex; align-items: center; position: relative; }
 .hero-content { width: 52%; }
@@ -141,7 +140,7 @@ img { display: block; max-width: 100%; }
 .footer-grid h3 { color: white; font-size: 13px; margin: 5px 0 16px; }
 .footer-grid div > a:not(.brand) { display: block; font-size: 11px; margin: 9px 0; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.08); margin-top: 35px; padding-top: 15px; display: flex; justify-content: space-between; font-size: 10px; }
-.page-hero { min-height: 270px; display:flex; align-items:center; color:white; background: linear-gradient(120deg, rgba(16,30,66,.96), rgba(65,43,178,.88)), url("../assets/images/school-hero.png") center/cover; }
+.page-hero { min-height: 270px; display:flex; align-items:center; color:white; background: linear-gradient(120deg, rgba(16,30,66,.96), rgba(65,43,178,.88)), url("../assets/images/logo/sdps-brand-banner.png") center/contain no-repeat; }
 .page-hero h1 { margin:10px 0 8px; font-size:52px; letter-spacing:-2px; }
 .page-hero p { max-width:620px; margin:0; color:#dfe5f7; line-height:1.7; }
 .breadcrumbs { font-size:12px; color:#b9c8ff; }
@@ -174,7 +173,7 @@ img { display: block; max-width: 100%; }
 .contact-details h3 { margin:0 0 5px;font-size:14px; }
 .contact-details p { margin:0;color:var(--muted);font-size:13px; }
 .login-shell { min-height:calc(100vh - 112px); display:grid; grid-template-columns:1fr 1fr; background:var(--soft); }
-.login-brand { display:flex; flex-direction:column; justify-content:center; padding:70px; color:white; background:linear-gradient(145deg,rgba(16,30,66,.94),rgba(90,50,185,.92)),url("../assets/images/school-hero.png") center/cover; }
+.login-brand { display:flex; flex-direction:column; justify-content:center; padding:70px; color:white; background:linear-gradient(145deg,rgba(16,30,66,.94),rgba(90,50,185,.92)),url("../assets/images/logo/sdps-brand-banner.png") center/contain no-repeat; background-color:#10204a; }
 .login-brand h1 { font-size:48px;line-height:1.1;margin:15px 0; }
 .login-brand p { max-width:430px;line-height:1.8;color:#dfe5f7; }
 .login-form-wrap { display:grid;place-items:center;padding:40px; }

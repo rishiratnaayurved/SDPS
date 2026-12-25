@@ -58,7 +58,7 @@
   .content-copy h2 { font-size:32px; }
   .check-list, .timeline { grid-template-columns:1fr; }
   .content-grid img { height:260px; }
-  .brand-mark { width: 38px; height: 38px; }
+  .brand-logo { width: 42px; height: 42px; }
   .brand-copy strong { font-size: 20px; }
   .brand-copy small { font-size: 7px; }
   .hero { height: 590px; }
