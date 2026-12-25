@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /teacher/
 Disallow: /parent-dashboard/
 
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://sdpschools.netlify.app/sitemap.xml
