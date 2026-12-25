@@ -242,3 +242,14 @@ img { display: block; max-width: 100%; }
 .verified-facilities article { border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center; }
 .verified-facilities h3 { color:var(--navy);font-size:15px;margin:0 0 8px; }
 .verified-facilities p { color:var(--muted);font-size:12px;line-height:1.7;margin:0; }
+:focus-visible { outline:3px solid var(--gold);outline-offset:3px; }
+.main-nav a { position:relative; transition:color .22s ease,border-color .22s ease; }
+.main-nav a::after { content:"";position:absolute;left:0;right:100%;bottom:21px;height:2px;background:var(--gold);transition:right .22s ease; }
+.main-nav a:hover::after, .main-nav a.active::after { right:0; }
+.btn, .class-card, .home-class-grid a, .why-grid article, .subject-chip, .facility-grid article, .page-card { transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background .22s ease; }
+.subject-chip:hover, .facility-grid article:hover, .page-card:hover, .why-grid article:hover { border-color:#b9cce6;box-shadow:0 12px 28px rgba(16,45,85,.08); }
+.premium-media img, .smart-media img, .portal-preview img, .content-grid img { transition:transform .35s ease; }
+.premium-media:hover img, .smart-media:hover img, .portal-preview:hover img, .content-grid:hover img { transform:scale(1.015); }
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important; }
+}

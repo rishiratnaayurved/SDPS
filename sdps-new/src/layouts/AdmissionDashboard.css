@@ -1,0 +1,192 @@
+.admission-shell {
+  --admission-navy: #102d55;
+  --admission-sky: #e8f3ff;
+  --admission-gold: #d6ad58;
+  --admission-ink: #1b2430;
+  --admission-muted: #6d7889;
+  --admission-line: #e2e8f0;
+  min-height: 100vh;
+  display: flex;
+  background: #f5f8fc;
+  color: var(--admission-ink);
+}
+
+.admission-sidebar { position: fixed; z-index: 60; inset: 0 auto 0 0; width: 258px; display: flex; flex-direction: column; background: var(--admission-navy); color: white; padding: 22px 14px 14px; }
+.admission-brand { display: flex; align-items: center; gap: 12px; padding: 3px 10px 24px; color: white; }
+.admission-brand-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: var(--admission-gold); color: var(--admission-navy); font-size: 23px; font-weight: 900; }
+.admission-brand strong, .admission-brand small { display: block; }
+.admission-brand strong { font-size: 19px; letter-spacing: .5px; }
+.admission-brand small { margin-top: 3px; color: #d6ad58; font-size: 8px; font-weight: 800; letter-spacing: .8px; }
+.admission-sidebar-label { padding: 0 12px 10px; color: #a9bdd7; font-size: 8px; font-weight: 800; letter-spacing: 1px; }
+.admission-sidebar-nav { display: grid; gap: 4px; overflow-y: auto; }
+.admission-sidebar-nav a { min-height: 43px; display: flex; align-items: center; gap: 10px; padding: 0 11px; border-radius: 8px; color: #dbe5f2; font-size: 11px; font-weight: 650; transition: background .18s, color .18s; }
+.admission-sidebar-nav a:hover, .admission-sidebar-nav a.active { background: rgba(255,255,255,.12); color: white; }
+.admission-sidebar-nav a.active { box-shadow: inset 3px 0 var(--admission-gold); }
+.admission-nav-icon { width: 25px; height: 25px; flex: 0 0 25px; display: inline-grid; place-items: center; border: 1px solid rgba(255,255,255,.18); border-radius: 7px; color: #f1d58f; font-size: 8px; font-weight: 900; }
+.admission-sidebar-bottom { display: flex; align-items: center; gap: 9px; margin-top: auto; padding: 12px 10px 3px; border-top: 1px solid rgba(255,255,255,.12); color: #dbe5f2; font-size: 9px; }
+.admission-status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--admission-gold); }
+.admission-main { width: calc(100% - 258px); min-height: 100vh; margin-left: 258px; }
+.admission-topbar { min-height: 68px; display: flex; align-items: center; gap: 14px; padding: 0 25px; background: white; border-bottom: 1px solid var(--admission-line); }
+.admission-breadcrumb { color: var(--admission-muted); font-size: 11px; font-weight: 700; }
+.admission-breadcrumb span { padding: 0 8px; color: #aab4c2; }
+.admission-profile-menu { position: relative; margin-left: auto; }
+.admission-profile-trigger { display: flex; align-items: center; gap: 8px; padding: 5px 7px; border: 1px solid transparent; border-radius: 9px; background: white; color: var(--admission-ink); cursor: pointer; text-align: left; }
+.admission-profile-trigger:hover, .admission-profile-trigger[aria-expanded="true"] { border-color: var(--admission-line); background: #fbfcfe; }
+.admission-avatar { width: 33px; height: 33px; display: grid; place-items: center; border-radius: 50%; background: var(--admission-sky); color: var(--admission-navy); font-size: 9px; font-weight: 900; }
+.admission-profile-label strong, .admission-profile-label small { display: block; }
+.admission-profile-label strong { color: var(--admission-navy); font-size: 9px; }
+.admission-profile-label small { margin-top: 3px; color: #9a782f; font-size: 7px; font-weight: 900; letter-spacing: .5px; }
+.admission-profile-popover { position: absolute; z-index: 50; top: calc(100% + 8px); right: 0; width: 235px; padding: 14px; border: 1px solid var(--admission-line); border-radius: 10px; background: white; box-shadow: 0 14px 36px rgba(16,45,85,.14); }
+.admission-profile-popover > strong { color: #8a6825; font-size: 9px; letter-spacing: .6px; }
+.admission-profile-popover p { margin: 8px 0; color: var(--admission-muted); font-size: 10px; line-height: 1.5; }
+.admission-profile-popover a { display: block; padding: 9px 0; border-top: 1px solid var(--admission-line); color: var(--admission-navy); font-size: 10px; font-weight: 800; }
+.admission-profile-popover small { display: block; color: var(--admission-muted); font-size: 8px; }
+.admission-content { width: min(1440px, 100%); margin: 0 auto; padding: 20px 25px 42px; }
+.admission-preview-alert { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border: 1px solid #ead8ac; border-radius: 9px; background: #fff9eb; color: #5e4d27; font-size: 10px; line-height: 1.5; }
+.admission-preview-alert strong { flex: 0 0 auto; color: #775a1c; font-size: 8px; letter-spacing: .5px; }
+.admission-page-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; margin: 25px 0 17px; }
+.admission-eyebrow { color: #a17b32; font-size: 9px; font-weight: 900; letter-spacing: 1.4px; }
+.admission-page-heading h1 { margin: 7px 0 5px; color: var(--admission-navy); font-size: clamp(24px, 3vw, 31px); letter-spacing: -.7px; }
+.admission-page-heading p { max-width: 720px; margin: 0; color: var(--admission-muted); font-size: 11px; line-height: 1.65; }
+.admission-demo-tag, .admission-pending-tag { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; border-radius: 999px; background: #fff3d4; color: #75591d; font-size: 8px; font-weight: 900; letter-spacing: .5px; padding: 7px 9px; }
+.admission-metric-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.admission-metric-card, .admission-panel { border: 1px solid var(--admission-line); border-radius: 11px; background: white; box-shadow: 0 5px 16px rgba(16,45,85,.035); }
+.admission-metric-card { min-height: 130px; display: grid; grid-template-columns: 1fr auto; align-content: start; padding: 13px; }
+.admission-metric-icon { grid-column: 2; grid-row: 1 / span 2; width: 31px; height: 31px; display: grid; place-items: center; border-radius: 8px; background: var(--admission-sky); color: var(--admission-navy); font-size: 8px; font-weight: 900; }
+.admission-metric-label { grid-column: 1; grid-row: 1; max-width: 130px; padding-top: 2px; color: var(--admission-muted); font-size: 9px; font-weight: 700; line-height: 1.4; }
+.admission-metric-card strong { grid-column: 1 / -1; margin-top: 15px; color: var(--admission-navy); font-size: 24px; line-height: 1; }
+.admission-metric-card small { grid-column: 1 / -1; margin-top: 8px; color: #96722b; font-size: 7px; font-weight: 850; }
+.admission-overview-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr); gap: 12px; margin-top: 14px; }
+.admission-panel { padding: 16px; }
+.admission-panel-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.admission-panel-heading h2 { margin: 0; color: var(--admission-navy); font-size: 13px; }
+.admission-panel-heading p { margin: 5px 0 0; color: var(--admission-muted); font-size: 9px; line-height: 1.5; }
+.admission-panel-link { display: block; padding-top: 10px; border-top: 1px solid var(--admission-line); color: var(--admission-navy); font-size: 9px; font-weight: 850; }
+.admission-panel-link span { color: #a17b32; }
+.admission-status-summary { display: grid; gap: 0; margin: 13px 0 12px; }
+.admission-status-summary > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid #eef1f5; color: #58677b; font-size: 9px; }
+.admission-status-summary strong { color: var(--admission-navy); font-size: 13px; }
+.admission-quick-panel { margin-top: 14px; }
+.admission-quick-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.admission-quick-grid a { min-height: 49px; display: flex; align-items: center; gap: 8px; padding: 7px; border: 1px solid var(--admission-line); border-radius: 8px; color: var(--admission-navy); transition: border-color .2s, background .2s, transform .2s; }
+.admission-quick-grid a:hover { transform: translateY(-2px); border-color: var(--admission-gold); background: #fffdf7; }
+.admission-quick-grid .admission-nav-icon { border-color: #e6edf6; background: var(--admission-sky); color: var(--admission-navy); }
+.admission-quick-grid strong { font-size: 8px; }
+.admission-quick-grid a > span:last-child { margin-left: auto; color: #a17b32; }
+.admission-secondary-button, .admission-primary-button, .admission-quiet-button, .admission-inline-button { min-height: 35px; display: inline-flex; align-items: center; justify-content: center; padding: 0 11px; border: 1px solid var(--admission-line); border-radius: 7px; background: white; color: var(--admission-navy); font-size: 9px; font-weight: 850; cursor: pointer; transition: border-color .18s, background .18s, transform .18s; }
+.admission-secondary-button:hover, .admission-inline-button:hover, .admission-quiet-button:hover { border-color: var(--admission-gold); background: #fffdf7; }
+.admission-primary-button { border-color: var(--admission-navy); background: var(--admission-navy); color: white; }
+.admission-primary-button:hover { transform: translateY(-1px); background: #183c6a; }
+.admission-list-panel, .admission-form-panel { padding: 0; overflow: hidden; }
+.admission-list-panel > .admission-panel-heading, .admission-form-panel > .admission-panel-heading { align-items: center; padding: 16px; border-bottom: 1px solid var(--admission-line); }
+.admission-toolbar { display: flex; align-items: center; gap: 9px; padding: 12px 16px; }
+.admission-search { min-width: 160px; max-width: 350px; height: 36px; display: flex; align-items: center; gap: 8px; flex: 1; padding: 0 9px; border: 1px solid var(--admission-line); border-radius: 7px; color: var(--admission-muted); }
+.admission-search > span { font-size: 17px; }
+.admission-search input { width: 100%; border: 0; outline: 0; color: var(--admission-ink); font-size: 9px; }
+.admission-filter { display: flex; align-items: center; gap: 7px; color: var(--admission-muted); font-size: 8px; }
+.admission-filter select, .admission-status-control select { min-height: 36px; max-width: 170px; border: 1px solid var(--admission-line); border-radius: 7px; background: white; padding: 0 8px; color: var(--admission-ink); font-size: 8px; }
+.admission-table-wrap { width: 100%; overflow-x: auto; }
+.admission-table { width: 100%; border-collapse: collapse; text-align: left; }
+.admission-table th { padding: 10px 14px; background: #f8fafd; color: #758195; font-size: 8px; font-weight: 850; letter-spacing: .45px; text-transform: uppercase; }
+.admission-table td { padding: 11px 14px; border-top: 1px solid #eef1f5; color: #536176; font-size: 8px; white-space: nowrap; }
+.admission-table td strong { color: var(--admission-navy); font-size: 8px; }
+.admission-table td a { color: var(--admission-navy); font-size: 8px; font-weight: 850; }
+.admission-table-status { color: #8a6825; font-size: 8px; font-weight: 800; }
+.admission-inline-button { min-height: 28px; padding: 0 8px; font-size: 8px; }
+.admission-empty-state { display: grid; justify-items: center; padding: 38px 18px; text-align: center; }
+.admission-empty-state.is-compact { padding: 20px 12px; }
+.admission-empty-state > span { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--admission-sky); color: var(--admission-navy); font-size: 21px; }
+.admission-empty-state h3 { margin: 11px 0 5px; color: var(--admission-navy); font-size: 12px; }
+.admission-empty-state p { max-width: 470px; margin: 0; color: var(--admission-muted); font-size: 9px; line-height: 1.6; }
+.admission-form-panel { margin-bottom: 13px; }
+.admission-form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 12px; padding: 15px 16px 16px; }
+.admission-field { display: grid; gap: 6px; color: #637084; font-size: 9px; font-weight: 750; }
+.admission-field input, .admission-field select, .admission-field textarea { width: 100%; min-height: 36px; border: 1px solid var(--admission-line); border-radius: 7px; background: white; padding: 8px 9px; color: var(--admission-ink); font: inherit; font-size: 9px; }
+.admission-field textarea { resize: vertical; }
+.admission-field-wide, .admission-form-note, .admission-form .admission-primary-button { grid-column: 1 / -1; }
+.admission-form-note { margin: 0; padding: 9px 10px; border-radius: 6px; background: #fff9eb; color: #725a2b; font-size: 8px; line-height: 1.5; }
+.admission-form .admission-primary-button { justify-self: start; }
+.admission-detail-panel { max-width: 900px; }
+.admission-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; margin-top: 18px; }
+.admission-detail-item { display: grid; gap: 5px; padding: 12px 0; border-top: 1px solid var(--admission-line); }
+.admission-detail-item span { color: var(--admission-muted); font-size: 8px; }
+.admission-detail-item strong { color: var(--admission-navy); font-size: 10px; }
+.admission-detail-note { display: grid; gap: 5px; margin-top: 7px; padding: 12px; border-radius: 7px; background: #f7faff; color: var(--admission-muted); font-size: 9px; }
+.admission-detail-note strong { color: var(--admission-navy); font-size: 9px; }
+.admission-detail-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+.admission-honesty-note { margin: 13px 0 0; color: #7a6130; font-size: 8px; line-height: 1.55; }
+.admission-panel-note { padding: 0 16px 14px; }
+.admission-detail-demo-tools { max-width: 900px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 11px; color: var(--admission-muted); font-size: 8px; }
+.admission-status-list { display: grid; }
+.admission-status-row { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(210px, 1fr) auto; align-items: center; gap: 14px; padding: 13px 16px; border-top: 1px solid #eef1f5; }
+.admission-status-row > div { display: grid; gap: 5px; }
+.admission-status-row > div strong { color: var(--admission-navy); font-size: 9px; }
+.admission-status-row > div span { color: var(--admission-muted); font-size: 8px; }
+.admission-status-control { display: grid; gap: 5px; color: var(--admission-muted); font-size: 8px; }
+.admission-status-control select { max-width: none; width: 100%; }
+.admission-status-row > a { color: var(--admission-navy); font-size: 8px; font-weight: 850; }
+.admission-settings-list { display: grid; max-width: 600px; margin-top: 15px; }
+.admission-settings-list > div { display: flex; justify-content: space-between; gap: 15px; padding: 12px 0; border-top: 1px solid var(--admission-line); font-size: 9px; }
+.admission-settings-list span { color: var(--admission-muted); }
+.admission-settings-list strong { color: var(--admission-navy); text-align: right; }
+.admission-menu-toggle { display: none; }
+.admission-sidebar-backdrop { display: none; }
+
+@media (max-width: 1150px) {
+  .admission-sidebar { width: 230px; }
+  .admission-main { width: calc(100% - 230px); margin-left: 230px; }
+  .admission-content { padding-inline: 19px; }
+  .admission-topbar { padding-inline: 19px; }
+  .admission-metric-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .admission-overview-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .admission-sidebar { width: 270px; transform: translateX(-100%); transition: transform .22s ease; box-shadow: 14px 0 35px rgba(16,45,85,.18); }
+  .admission-sidebar.is-open { transform: translateX(0); }
+  .admission-sidebar-backdrop { position: fixed; z-index: 55; inset: 0; display: block; border: 0; background: rgba(9,24,44,.4); }
+  .admission-main { width: 100%; margin-left: 0; }
+  .admission-topbar { min-height: 60px; padding-inline: 14px; }
+  .admission-menu-toggle { width: 35px; height: 35px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border: 1px solid var(--admission-line); border-radius: 8px; background: white; }
+  .admission-menu-toggle span { width: 16px; height: 2px; border-radius: 2px; background: var(--admission-navy); }
+  .admission-content { padding: 13px 14px 30px; }
+  .admission-preview-alert { align-items: flex-start; flex-direction: column; gap: 4px; padding: 10px 12px; }
+  .admission-page-heading { align-items: flex-start; flex-direction: column; margin: 21px 0 15px; }
+  .admission-metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admission-quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admission-toolbar { align-items: stretch; flex-wrap: wrap; }
+  .admission-search { flex-basis: 100%; max-width: none; }
+  .admission-filter { flex: 1; justify-content: space-between; }
+  .admission-filter select { max-width: none; flex: 1; }
+}
+
+@media (max-width: 480px) {
+  .admission-breadcrumb { font-size: 9px; }
+  .admission-profile-trigger { gap: 5px; padding: 3px; }
+  .admission-avatar { width: 29px; height: 29px; }
+  .admission-profile-label strong { font-size: 8px; }
+  .admission-profile-label small { font-size: 6px; }
+  .admission-metric-grid { gap: 8px; }
+  .admission-metric-card { min-height: 118px; padding: 10px; }
+  .admission-metric-label { font-size: 8px; }
+  .admission-metric-card strong { font-size: 22px; }
+  .admission-panel { padding: 13px; }
+  .admission-list-panel, .admission-form-panel { padding: 0; }
+  .admission-list-panel > .admission-panel-heading, .admission-form-panel > .admission-panel-heading { padding: 13px; }
+  .admission-quick-grid { gap: 6px; }
+  .admission-quick-grid a { min-height: 46px; gap: 6px; padding: 6px; }
+  .admission-quick-grid strong { font-size: 7px; }
+  .admission-toolbar { padding: 11px; }
+  .admission-form { grid-template-columns: 1fr; }
+  .admission-field-wide, .admission-form-note, .admission-form .admission-primary-button { grid-column: auto; }
+  .admission-detail-grid { grid-template-columns: 1fr; }
+  .admission-detail-demo-tools { align-items: flex-start; flex-direction: column; }
+  .admission-status-row { grid-template-columns: 1fr auto; gap: 9px; }
+  .admission-status-control { grid-column: 1 / -1; grid-row: 2; }
+  .admission-status-row > a { grid-column: 2; grid-row: 1; }
+  .admission-panel-note { padding: 0 13px 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admission-shell *, .admission-shell *::before, .admission-shell *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

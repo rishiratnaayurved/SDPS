@@ -75,6 +75,7 @@
   .footer-grid div:last-child { display: none; }
 }
 @media (max-width: 560px) {
+  .topic-grid { grid-template-columns:1fr; }
   .premium-copy h2 { font-size:32px; }
   .premium-media { height:260px;padding:10px; }
   .gold-badge { padding:12px 14px; }

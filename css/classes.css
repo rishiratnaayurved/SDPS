@@ -34,6 +34,28 @@
 .class-info-list strong { color:var(--navy); }
 .class-info-list span { color:var(--muted); text-align:right; }
 .notice-box { background:var(--sky); border-left:4px solid var(--blue); border-radius:8px; padding:14px; color:#40506f; font-size:12px; line-height:1.7; }
+.topic-grid { display:grid;grid-template-columns:repeat(2,1fr);gap:10px; }
+.topic-card { background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px;transition:.22s ease; }
+.topic-card:hover { background:white;border-color:#b9cce6;box-shadow:0 10px 24px rgba(16,45,85,.08);transform:translateY(-2px); }
+.topic-card h3 { color:var(--navy);font-size:13px;margin:0 0 7px; }
+.topic-card p { color:var(--muted);font-size:11px;line-height:1.65;margin:0; }
+.class-pagination { display:flex;justify-content:space-between;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line); }
+.class-pagination a { margin:0!important;width:auto!important;color:var(--blue);font-size:11px;font-weight:800; }
+.chapter-overview { display:grid;gap:10px; }
+.chapter-overview article { display:flex;gap:12px;border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--soft); }
+.chapter-overview article > strong { width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:var(--sky);color:var(--navy);display:grid;place-items:center;font-size:10px; }
+.chapter-overview h3 { color:var(--navy);font-size:13px;margin:0 0 4px; }
+.chapter-overview p { margin:0;font-size:11px;line-height:1.6; }
+.practice-list { display:grid;gap:10px; }
+.practice-item { border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--soft); }
+.practice-item > span { display:inline-block;color:var(--blue);font-size:9px;font-weight:800;text-transform:uppercase;margin-bottom:7px; }
+.practice-item strong { display:block;color:var(--navy);font-size:12px;line-height:1.55; }
+.practice-item p { color:var(--muted);font-size:11px;margin:8px 0 0; }
+.answer-key { margin-top:14px;border:1px solid #d7e2f3;border-radius:9px;padding:12px;background:#f8fbff; }
+.answer-key summary { color:var(--navy);font-size:12px;font-weight:800;cursor:pointer; }
+.answer-key ol { color:var(--muted);font-size:12px;margin:12px 0 0 18px;line-height:1.8; }
+.answer-key:focus-within { outline:3px solid rgba(214,173,88,.45);outline-offset:2px; }
+.sample-content-note { color:#7a6a42!important;font-size:10px!important;background:#fff8e8;border-radius:8px;padding:10px;margin-top:14px!important; }
 @media (min-width:901px) {
   .main-nav { gap:16px; }
   .main-nav a { font-size:11px; }
