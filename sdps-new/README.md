@@ -1,16 +1,20 @@
-# React + Vite
+# Shree Shyam Medical Agency
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React, Vite, and React Router frontend foundation for a public medical store website and management preview.
 
-Currently, two official plugins are available:
+## Frontend
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+Build and lint with `npm run build` and `npm run lint`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The SSMA business name, short name, tagline, logo path, and brand colors are configured in `src/config/site.js`. The original logo is served from `public/assets/ssma-logo.png`.
 
-## Expanding the Oxlint configuration
+Store address, phone, email, licence details, catalogue data, account access, orders, and payments are not configured or connected. Search, medicine enquiries, prescription upload, and all management pages remain previews.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The server currently provides a health endpoint. Its Prisma schema is an initial medical-store proposal only; no database connection or migrations have been created.
+
+Management routes display that authentication and backend integration are pending. The existing backend has not been connected to this frontend.

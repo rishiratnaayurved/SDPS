@@ -1,0 +1,49 @@
+[build]
+  base = "sdps-new"
+  command = "npm run build && cp ../robots.txt dist/robots.txt && cp ../sitemap.xml dist/sitemap.xml"
+  publish = "dist"
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/categories.html"
+  to = "/categories"
+  status = 301
+
+[[redirects]]
+  from = "/search.html"
+  to = "/search"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/store.html"
+  to = "/store"
+  status = 301
+
+[[redirects]]
+  from = "/account.html"
+  to = "/account"
+  status = 301
+
+[[redirects]]
+  from = "/orders.html"
+  to = "/account/orders"
+  status = 301
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

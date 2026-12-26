@@ -1,3 +1,3 @@
 ﻿export function getHealth(_request, response) {
-  response.status(200).json({ status: 'ok', message: 'SDPS API is running.' });
+  response.status(200).json({ status: 'ok', message: 'SSMA API is running.' });
 }
